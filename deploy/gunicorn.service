@@ -5,9 +5,9 @@ After=network.target mysql.service
 [Service]
 User=root
 Group=root
-WorkingDirectory=/var/www/yuanjiang
-EnvironmentFile=/var/www/yuanjiang/.env
-ExecStart=/var/www/yuanjiang/venv/bin/gunicorn config.wsgi:application \
+WorkingDirectory=/www/wwwroot/yuanjiang
+EnvironmentFile=/www/wwwroot/yuanjiang/.env
+ExecStart=/www/wwwroot/yuanjiang/venv/bin/gunicorn config.wsgi:application \
     --bind 127.0.0.1:8000 \
     --workers 2 \
     --log-file /var/log/gunicorn.log
