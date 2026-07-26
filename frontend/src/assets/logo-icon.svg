@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <!-- 外接圆 — 象征「源」 -->
+  <circle cx="24" cy="24" r="20" stroke="#c9a96e" stroke-width="1.2"/>
+  <!-- 外菱形 — 象征「匠」的精准 -->
+  <polygon points="24,4 44,24 24,44 4,24" stroke="#c9a96e" stroke-width="1.2" fill="none"/>
+  <!-- 内菱形 — 层次与纵深 -->
+  <polygon points="24,12 36,24 24,36 12,24" stroke="#c9a96e" stroke-width="0.8" fill="none"/>
+  <!-- 中心锚点 — 原点 / 源头 -->
+  <circle cx="24" cy="24" r="1.8" fill="#c9a96e"/>
+</svg>

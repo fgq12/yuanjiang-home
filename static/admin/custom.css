@@ -1,0 +1,44 @@
+/* 修复 SimpleUI 弹窗（历史记录等）的布局问题 */
+.el-dialog__header {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    padding: 20px 24px 16px !important;
+}
+.el-dialog__title {
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    line-height: 1.4 !important;
+}
+.el-dialog__headerbtn {
+    position: static !important;
+    flex-shrink: 0 !important;
+    margin-left: 16px !important;
+}
+.el-dialog__headerbtn .el-dialog__close {
+    font-size: 20px !important;
+    color: #909399 !important;
+}
+
+/* 弹窗内容区域 */
+.el-dialog__body {
+    padding: 10px 24px 24px !important;
+}
+.simpleui-dialog .el-dialog__body {
+    word-break: break-word !important;
+}
+
+/* 修复底部历史按钮 */
+.submit-row .historylink {
+    display: inline-block !important;
+    padding: 10px 20px !important;
+    background: #f5f5f5 !important;
+    border: 1px solid #ddd !important;
+    border-radius: 4px !important;
+    color: #333 !important;
+    text-decoration: none !important;
+    font-size: 13px !important;
+}
+.submit-row .historylink:hover {
+    background: #e8e8e8 !important;
+}
