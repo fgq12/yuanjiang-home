@@ -45,7 +45,7 @@ echo "=== 9. 创建 .env 配置文件 ==="
 cat > .env <<EOF
 SECRET_KEY=$(python3 -c "import secrets; print(secrets.token_urlsafe(50))")
 DEBUG=False
-ALLOWED_HOSTS=你的域名.com,www.你的域名.com,你的服务器IP
+ALLOWED_HOSTS=jyjj.online,www.jyjj.online,你的服务器IP
 DATABASE_URL=mysql://yuanjiang:YuanJiang@2026!@127.0.0.1:3306/yuanjiang
 EOF
 
